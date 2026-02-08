@@ -32,7 +32,6 @@ Este projeto tem como objetivo demonstrar, de forma clara e didática, os seguin
 A arquitetura do agente é baseada no padrão **ReAct (Reason + Act)**, que permite ao modelo alternar entre raciocínio e execução de ações. O fluxo lógico pode ser visualizado da seguinte forma: 
 
 ![Diagrama de Visão](docs/agent.png)
-```
 
 **Raciocínio (Reason):** O Large Language Model (LLM) toma decisões com base no contexto atual da conversa.
 
@@ -42,14 +41,14 @@ A arquitetura do agente é baseada no padrão **ReAct (Reason + Act)**, que perm
 
 A organização do projeto segue a seguinte estrutura de diretórios e arquivos:
 
-```
+```text
 langgraph-chat-agent/
-├── app.py            # Ponto de entrada principal da aplicação
-├── graph.py          # Definição do grafo LangGraph e lógica de fluxo
-├── state.py          # Definição do estado tipado da aplicação
-├── tools.py          # Implementação das ferramentas utilizadas pelo agente
-├── requirements.txt  # Lista de dependências do projeto
-└── README.md         # Documentação do projeto
+├── app.py           # Ponto de entrada principal da aplicação
+├── graph.py         # Definição do grafo LangGraph e lógica de fluxo
+├── state.py         # Definição do estado tipado da aplicação
+├── tools.py         # Implementação das ferramentas utilizadas pelo agente
+├── requirements.txt # Lista de dependências do projeto
+└── README.md        # Documentação do projeto
 ```
 
 ## Estado da Aplicação
